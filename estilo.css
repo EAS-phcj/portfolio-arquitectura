@@ -1,0 +1,194 @@
+/* Estilo geral do portfólio de Arquitectura */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16px;
+    color: #1f2933;
+    background-color: #f5f3ef;
+    margin: 0;
+    padding: 0;
+    line-height: 1.65;
+}
+
+/* Cabeçalho e navegação */
+header {
+    background-color: #1c252c;
+    color: #ffffff;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #e2b87a;
+    margin: 0 0 8px 0;
+}
+
+nav {
+    margin-top: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0 12px;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #2f3e4a;
+    color: #e2b87a;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 26px;
+    background-color: #ffffff;
+    border: 1px solid #d6d0c4;
+    border-radius: 6px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #1c252c;
+    text-align: left;
+}
+
+h3 {
+    font-size: 19px;
+    color: #8c5a2b;
+}
+
+p {
+    font-size: 16px;
+    color: #323f4b;
+    text-align: justify;
+}
+
+.centro {
+    text-align: center;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #d6d0c4;
+    margin: 22px 0;
+}
+
+/* Imagens */
+.foto-perfil {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #8c5a2b;
+    display: block;
+    margin: 15px auto;
+}
+
+.img-projeto {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    border: 2px solid #9aa5b1;
+    border-radius: 4px;
+    display: block;
+    margin: 12px 0;
+}
+
+/* Tabelas (borda, alinhamento e cor de fundo) */
+table.tabela-estilo {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #1c252c;
+    background-color: #faf8f5;
+    text-align: left;
+    margin: 20px 0;
+}
+
+table.tabela-estilo th {
+    background-color: #1c252c;
+    color: #ffffff;
+    font-size: 16px;
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #1c252c;
+}
+
+table.tabela-estilo td {
+    background-color: #ffffff;
+    color: #1f2933;
+    font-size: 15px;
+    padding: 10px 12px;
+    border: 1px solid #cbd2d9;
+    vertical-align: top;
+}
+
+table.tabela-estilo tr:nth-child(even) td {
+    background-color: #f3ece1;
+}
+
+/* Formulário de contacto */
+form {
+    background-color: #faf8f5;
+    padding: 20px;
+    border: 1px solid #d6d0c4;
+    border-radius: 6px;
+}
+
+label {
+    font-weight: bold;
+    color: #1c252c;
+    display: block;
+    margin-top: 12px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    border: 1px solid #9aa5b1;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 16px;
+    background-color: #8c5a2b;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6b431e;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 18px;
+    background-color: #1c252c;
+    color: #e4e7eb;
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+footer p {
+    color: #e4e7eb;
+    text-align: center;
+    font-size: 14px;
+}
